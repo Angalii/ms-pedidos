@@ -56,3 +56,4 @@ git clone https://github.com/Angalii/ms-pedidos.git
 5. Desplegar el servicio.
 
 ## URL del servicio desplegado
+https://ms-pedidos-sumn.onrender.com/
